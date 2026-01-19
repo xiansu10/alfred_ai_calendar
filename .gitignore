@@ -1,0 +1,349 @@
+# =============================================
+# AI Calendar - .gitignore
+# Comprehensive ignore rules for cross-platform
+# =============================================
+
+# ---------------------------------------------
+# macOS
+# ---------------------------------------------
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+.AppleDouble
+.LSOverride
+.DocumentRevisions-V100
+.fseventsd
+.TemporaryItems
+.VolumeIcon.icns
+.com.apple.timemachine.donotpresent
+
+# Thumbnails
+*.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Files that might appear in the root of a volume
+.AppleDB
+.AppleDesktop
+Network Trash Folder
+Temporary Items
+.apdisk
+
+# iCloud
+*.icloud
+
+# ---------------------------------------------
+# Windows
+# ---------------------------------------------
+Thumbs.db
+Thumbs.db:encryptable
+ehthumbs.db
+ehthumbs_vista.db
+*.stackdump
+
+# Folder config file
+[Dd]esktop.ini
+
+# Recycle Bin used on file shares
+$RECYCLE.BIN/
+
+# Windows Installer files
+*.cab
+*.msi
+*.msix
+*.msm
+*.msp
+
+# Windows shortcuts
+*.lnk
+
+# ---------------------------------------------
+# Linux
+# ---------------------------------------------
+*~
+.fuse_hidden*
+.directory
+.Trash-*
+.nfs*
+
+# ---------------------------------------------
+# Python
+# ---------------------------------------------
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Distribution / packaging
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# PyInstaller
+*.manifest
+*.spec
+
+# Installer logs
+pip-log.txt
+pip-delete-this-directory.txt
+
+# Unit test / coverage reports
+htmlcov/
+.tox/
+.nox/
+.coverage
+.coverage.*
+.cache
+nosetests.xml
+coverage.xml
+*.cover
+*.py,cover
+.hypothesis/
+.pytest_cache/
+cover/
+
+# Virtual environments
+.env
+.venv
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+.python-version
+Pipfile.lock
+
+# Jupyter Notebook
+.ipynb_checkpoints
+
+# pyenv
+.python-version
+
+# mypy
+.mypy_cache/
+.dmypy.json
+dmypy.json
+
+# Pyre type checker
+.pyre/
+
+# pytype
+.pytype/
+
+# Cython debug symbols
+cython_debug/
+
+# ---------------------------------------------
+# IDEs and Editors
+# ---------------------------------------------
+
+# VS Code
+.vscode/
+*.code-workspace
+.history/
+
+# JetBrains (PyCharm, IntelliJ, etc.)
+.idea/
+*.iml
+*.ipr
+*.iws
+out/
+.idea_modules/
+
+# Sublime Text
+*.sublime-workspace
+*.sublime-project
+
+# Vim
+[._]*.s[a-v][a-z]
+!*.svg
+[._]*.sw[a-p]
+[._]s[a-rt-v][a-z]
+[._]ss[a-gi-z]
+[._]sw[a-p]
+Session.vim
+Sessionx.vim
+.netrwhist
+*~
+tags
+[._]*.un~
+
+# Emacs
+*~
+\#*\#
+/.emacs.desktop
+/.emacs.desktop.lock
+*.elc
+auto-save-list
+tramp
+.\#*
+.org-id-locations
+*_archive
+*_flymake.*
+/eshell/history
+/eshell/lastdir
+/elpa/
+*.rel
+/auto/
+.cask/
+dist/
+flycheck_*.el
+.projectile
+.dir-locals.el
+/network-security.data
+
+# TextMate
+*.tmproj
+*.tmproject
+tmtags
+
+# Notepad++
+nppBackup/
+
+# Xcode
+*.xcodeproj/
+*.xcworkspace/
+xcuserdata/
+DerivedData/
+*.moved-aside
+*.pbxuser
+!default.pbxuser
+*.mode1v3
+!default.mode1v3
+*.mode2v3
+!default.mode2v3
+*.perspectivev3
+!default.perspectivev3
+
+# ---------------------------------------------
+# Alfred Workflow Development
+# ---------------------------------------------
+# Exported workflow files (keep in releases/ only)
+# *.alfredworkflow
+
+# Alfred cache and preferences (if any local testing)
+*.alfredpreferences/
+
+# Workflow debug logs
+debug.log
+*.log
+
+# ---------------------------------------------
+# API Keys and Secrets
+# ---------------------------------------------
+# CRITICAL: Never commit API keys!
+.env
+.env.local
+.env.*.local
+*.env
+secrets.txt
+secrets.json
+config.local.py
+config.local.json
+**/api_key*
+**/apikey*
+**/*secret*
+**/*credential*
+
+# ---------------------------------------------
+# Build and Output
+# ---------------------------------------------
+build/
+dist/
+out/
+output/
+target/
+*.build/
+
+# ---------------------------------------------
+# Logs and Databases
+# ---------------------------------------------
+*.log
+*.sql
+*.sqlite
+*.sqlite3
+*.db
+
+# ---------------------------------------------
+# Archives
+# ---------------------------------------------
+*.7z
+*.dmg
+*.gz
+*.iso
+*.jar
+*.rar
+*.tar
+*.zip
+
+# Exception: Keep Alfred workflow in releases
+!releases/*.alfredworkflow
+
+# ---------------------------------------------
+# Temporary Files
+# ---------------------------------------------
+*.tmp
+*.temp
+*.bak
+*.backup
+*.swp
+*.swo
+*~
+.~lock.*
+
+# ---------------------------------------------
+# Node.js (if using any JS tooling)
+# ---------------------------------------------
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.npm
+.yarn-integrity
+.pnpm-debug.log*
+
+# ---------------------------------------------
+# Misc
+# ---------------------------------------------
+# Local notes
+TODO.md
+NOTES.md
+notes/
+scratch/
+test/
+tests/
+*.test.py
+
+# Documentation build
+docs/_build/
+site/
+
+# Backup files
+*.bak
+*.gho
+*.ori
+*.orig
+*.tmp
+
+# ---------------------------------------------
+# Project Specific
+# ---------------------------------------------
+# Add any project-specific ignores below
+

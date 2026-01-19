@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <!-- Subtle shadow -->
+    <filter id="shadow" x="-10%" y="-10%" width="120%" height="130%">
+      <feDropShadow dx="0" dy="4" stdDeviation="8" flood-color="#000000" flood-opacity="0.15"/>
+    </filter>
+    
+    <!-- Red gradient for header (macOS style) -->
+    <linearGradient id="redHeader" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#FF5F57"/>
+      <stop offset="100%" style="stop-color:#E8453C"/>
+    </linearGradient>
+    
+    <!-- Subtle AI accent gradient -->
+    <linearGradient id="aiAccent" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#007AFF"/>
+      <stop offset="100%" style="stop-color:#5856D6"/>
+    </linearGradient>
+    
+    <!-- Glow for AI sparkle -->
+    <filter id="aiGlow" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="3" result="coloredBlur"/>
+      <feMerge>
+        <feMergeNode in="coloredBlur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+  
+  <!-- Calendar body - white with rounded corners (macOS style) -->
+  <rect x="64" y="64" width="384" height="384" rx="48" ry="48" fill="#FFFFFF" filter="url(#shadow)"/>
+  
+  <!-- Red header bar -->
+  <path d="M64 112 Q64 64 112 64 L400 64 Q448 64 448 112 L448 148 L64 148 Z" fill="url(#redHeader)"/>
+  
+  <!-- Calendar binding holes -->
+  <g fill="#E8E8E8">
+    <circle cx="160" cy="64" r="16"/>
+    <circle cx="256" cy="64" r="16"/>
+    <circle cx="352" cy="64" r="16"/>
+  </g>
+  <g fill="#FFFFFF">
+    <circle cx="160" cy="64" r="10"/>
+    <circle cx="256" cy="64" r="10"/>
+    <circle cx="352" cy="64" r="10"/>
+  </g>
+  
+  <!-- Main text - "Day" -->
+  <text x="256" y="330" fill="#1C1C1E" font-family="-apple-system, SF Pro Display, Helvetica Neue, sans-serif" font-size="120" font-weight="300" text-anchor="middle">Day</text>
+  
+  <!-- AI sparkle indicator (LARGER, bottom right) -->
+  <g transform="translate(365, 365)" filter="url(#aiGlow)">
+    <!-- Main AI star/sparkle - scaled up -->
+    <path d="M0 -32 L6 -10 L28 -10 L11 5 L17 27 L0 14 L-17 27 L-11 5 L-28 -10 L-6 -10 Z" 
+          fill="url(#aiAccent)"/>
+    <!-- Accent dots - larger and more visible -->
+    <circle cx="35" cy="-18" r="6" fill="#007AFF" opacity="0.8"/>
+    <circle cx="-30" cy="22" r="5" fill="#5856D6" opacity="0.7"/>
+    <circle cx="14" cy="38" r="4" fill="#007AFF" opacity="0.6"/>
+  </g>
+  
+  <!-- Month/Title text -->
+  <text x="256" y="118" fill="#FFFFFF" font-family="-apple-system, SF Pro Display, Helvetica Neue, sans-serif" font-size="36" font-weight="600" text-anchor="middle" letter-spacing="2">Calendar</text>
+</svg>
