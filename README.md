@@ -12,7 +12,7 @@ An intelligent Alfred workflow that creates calendar events and reminders using 
 
 ## Features
 
-- **Natural Language Input** - Create events by typing naturally, e.g., `cal tomorrow 3pm meeting`
+- **Natural Language Input** - Create events by typing naturally, e.g., `event tomorrow 3pm meeting`
 - **Bilingual Support** - Works with both English and Chinese input
 - **Smart Date Parsing** - Understands "tomorrow", "next Monday", "weekend", etc.
 - **Automatic Calendar Selection** - Intelligently picks the best calendar/list
@@ -55,34 +55,34 @@ An intelligent Alfred workflow that creates calendar events and reminders using 
 
 ```bash
 # Basic event
-cal tomorrow 3pm meeting
+event tomorrow 3pm meeting
 
 # With location
-cal friday 7pm dinner at Olive Garden
+event friday 7pm dinner at Olive Garden
 
 # All-day event
-cal next monday vacation
+event next monday vacation
 
 # Recurring event
-cal every friday 5pm weekly review
+event every friday 5pm weekly review
 
 # Chinese input
-cal 明天下午3点开会
-cal 每周五下午5点会议
+event 明天下午3点开会
+event 每周五下午5点会议
 ```
 
 ### Reminders
 
 ```bash
 # Basic reminder
-rem buy groceries tomorrow
+remind buy groceries tomorrow
 
 # With specific time
-rem call mom tomorrow 6pm
+remind call mom tomorrow 6pm
 
 # Chinese input
-rem 明天买菜
-rem 下周一交报告
+remind 明天买菜
+remind 下周一交报告
 ```
 
 ### Time Keywords
@@ -122,7 +122,7 @@ rem 下周一交报告
 ┌─────────────────────────────────────────────────────────────┐
 │                      User Input                              │
 │                Alfred Keyword Trigger                        │
-│            cal <input>  │  rem <input>                      │
+│            event <input>  │  remind <input>                      │
 └─────────────────┬───────────────┬───────────────────────────┘
                   │               │
                   ▼               ▼

@@ -12,7 +12,7 @@
 ┌─────────────────────────────────────────────────────────────────┐
 │                         USER INPUT                               │
 │                    Alfred Keyword Trigger                        │
-│              cal <input>  │  rem <input>                        │
+│              event <input>  │  remind <input>                        │
 └──────────────────┬────────────────┬─────────────────────────────┘
                    │                │
                    ▼                ▼
@@ -224,14 +224,14 @@ User Input
 ### 3. 使用方法
 ```bash
 # 创建日历事件
-cal 明天下午3点开会
-cal 每周五下午5点meeting
-cal 周末团建
+event 明天下午3点开会
+event 每周五下午5点meeting
+event 周末团建
 
 # 创建提醒
-rem 明天买菜
-rem 周末健身
-rem 下周一交报告
+remind 明天买菜
+remind 周末健身
+remind 下周一交报告
 ```
 
 ---

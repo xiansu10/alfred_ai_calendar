@@ -71,12 +71,12 @@ This is the most critical step, **required for every redeployment**:
 On first use, macOS will request the following permissions:
 
 #### Calendar Permission
-1. Run `cal test event` to trigger permission request
+1. Run `event test event` to trigger permission request
 2. System shows **"Alfred wants to access your Calendar"**
 3. Click **OK** to allow
 
 #### Reminders Permission
-1. Run `rem test reminder` to trigger permission request
+1. Run `remind test reminder` to trigger permission request
 2. System shows **"Alfred wants to access your Reminders"**
 3. Click **OK** to allow
 
@@ -95,10 +95,10 @@ Run these test commands to confirm everything works:
 
 ```bash
 # Test calendar event creation
-cal tomorrow 3pm test event
+event tomorrow 3pm test event
 
 # Test reminder creation
-rem test reminder tomorrow
+remind test reminder tomorrow
 ```
 
 **Expected Results:**
@@ -173,16 +173,16 @@ For easier future migration, back up the following:
 │                                                     │
 │  📅 Create Calendar Events                          │
 │  ─────────────────────────                          │
-│  cal tomorrow 3pm meeting                           │
-│  cal friday 7pm dinner at Olive Garden              │
-│  cal every monday 9am standup                       │
-│  cal january 25 all day vacation                    │
+│  event tomorrow 3pm meeting                           │
+│  event friday 7pm dinner at Olive Garden              │
+│  event every monday 9am standup                       │
+│  event january 25 all day vacation                    │
 │                                                     │
 │  🔔 Create Reminders                                │
 │  ─────────────────────────                          │
-│  rem buy groceries tomorrow                         │
-│  rem submit report next monday                      │
-│  rem workout this weekend                           │
+│  remind buy groceries tomorrow                         │
+│  remind submit report next monday                      │
+│  remind workout this weekend                           │
 │                                                     │
 │  ⏰ Time Keywords                                   │
 │  ─────────────────────────                          │

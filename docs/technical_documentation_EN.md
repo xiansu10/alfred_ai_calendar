@@ -12,7 +12,7 @@ An intelligent calendar/reminder assistant based on Alfred + OpenAI API, support
 ┌─────────────────────────────────────────────────────────────────┐
 │                         USER INPUT                               │
 │                    Alfred Keyword Trigger                        │
-│              cal <input>  │  rem <input>                        │
+│              event <input>  │  remind <input>                        │
 └──────────────────┬────────────────┬─────────────────────────────┘
                    │                │
                    ▼                ▼
@@ -227,14 +227,14 @@ User Input
 ### 3. Usage
 ```bash
 # Create calendar events
-cal tomorrow 3pm meeting
-cal every friday 5pm meeting
-cal weekend team building
+event tomorrow 3pm meeting
+event every friday 5pm meeting
+event weekend team building
 
 # Create reminders
-rem buy groceries tomorrow
-rem workout this weekend
-rem submit report next monday
+remind buy groceries tomorrow
+remind workout this weekend
+remind submit report next monday
 ```
 
 ---
